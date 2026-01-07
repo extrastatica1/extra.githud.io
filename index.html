@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Поздравление для Зюзика</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Roboto:wght@400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #2c2c2c;
+            color: #f5f5f5;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: left;
+            padding: 40px;
+        }
+
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3rem;
+            font-weight: 700;
+            color: #ffd166;
+            margin-bottom: 40px;
+            text-align: center;
+            width: 100%;
+        }
+
+        .content {
+            display: flex;
+            align-items: flex-start;
+            gap: 30px;
+            max-width: 1200px; /* расширим место для текста и двух сторон */
+            width: 100%;
+        }
+
+        /* Колонка с фото или GIF-ками (верх и низ) */
+        .photo-column, .gif-column {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .photo, .gif {
+            max-width: 200px; /* одинаковый размер для всех изображений и гифок */
+            height: auto;
+            border-radius: 15px;
+        }
+
+        .lines {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            flex: 1;
+        }
+
+        .line {
+            font-size: 1.5rem;
+            color: #ffffffcc;
+            margin-bottom: 15px;
+            opacity: 0;
+            transform: translateX(-50px);
+            animation: slideIn 0.6s forwards;
+        }
+
+        @keyframes slideIn {
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .footer-text {
+            margin-top: 40px;
+            font-size: 1.2rem;
+            color: #ffffff99;
+            text-align: center;
+        }
+
+        /* Адаптивность */
+        @media (max-width: 1024px) {
+            .content {
+                flex-direction: column;
+                align-items: center;
+            }
+            .photo-column, .gif-column {
+                flex-direction: row;
+                gap: 20px;
+            }
+            .photo, .gif {
+                max-width: 45%;
+            }
+            .lines {
+                align-items: center;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            .line {
+                font-size: 1.2rem;
+            }
+            .footer-text {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Зюзик, поздравляю с Рождеством!</h1>
+
+    <div class="content">
+        <!-- Левая колонка с фото -->
+        <div class="photo-column">
+            <img class="photo" src="https://s6.iimage.su/s/07/th_g1oPYfMxuZySNYH5J1KdLkWWkLgSZ4TM6sz8iEkb.jpg" alt="Фото верхнее">
+            <img class="photo" src="https://s6.iimage.su/s/07/th_gY4nMngxtw2rD7h7cuuNJIA1OFtTXdSg0nK5kflg.jpg" alt="Фото нижнее">
+        </div>
+
+        <!-- Текст -->
+        <div class="lines">
+            <div class="line" style="animation-delay: 0.2s;">Ты мой зюзик</div>
+            <div class="line" style="animation-delay: 0.6s;">Ты мой сладусик</div>
+            <div class="line" style="animation-delay: 1s;">Ты мой трюфелечек</div>
+            <div class="line" style="animation-delay: 1.4s;">Ты мой тофик</div>
+            <div class="line" style="animation-delay: 1.8s;">Ты моя жинка</div>
+            <div class="line" style="animation-delay: 2.2s;">Ты мой пончичек шладкий</div>
+            <div class="line" style="animation-delay: 2.6s;">Ты мой котофейчик</div>
+            <div class="line" style="animation-delay: 3s;">Ты мой самая вкусная паста карбонарочка</div>
+            <div class="line" style="animation-delay: 3.4s;">Ты мой мурзик</div>
+            <div class="line" style="animation-delay: 3.8s;">Ты мой пушистик</div>
+        </div>
+
+        <!-- Правая колонка с GIF-ками -->
+        <div class="gif-column">
+            <img class="gif" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExOXdvNDF4cHRzOGwzYnhtN3Z4bjRjZmtianJydTNzNW1vYW9hZXZjcyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/N0asXui0ylCdZA72Ma/giphy.gif" alt="GIF верхний">
+            <img class="gif" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeWhybjM1OGJwdHoxOGc2aGZoN3UxbzhyYThvcTRiandpMHg3cXhpdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/DUhBTSgaLJvN7Uw5U7/giphy.gif" alt="GIF нижний">
+        </div>
+    </div>
+
+    <div class="footer-text">Пупсик, пусть все твои мечты сбудутся</div>
+
+</body>
+</html>
